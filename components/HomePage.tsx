@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import Image from "next/image";
 import { content } from "@/content";
 import type { Figure } from "@/content/types";
@@ -156,7 +157,17 @@ export function HomePage({ locale }: { locale: Locale }) {
                 <h3 className="text-xl font-semibold tracking-[-0.01em]">{project.title}</h3>
                 <p className="mt-0.5 text-[15px] text-muted">{project.context}</p>
                 <p className="mt-3 max-w-[64ch] leading-relaxed text-soft">{project.text}</p>
-                <p className="mt-2 text-sm text-muted">{project.stack}</p>
+                <p className="mt-2 text-sm text-muted">
+                  {project.stack}
+                  {project.links?.map((link) => (
+                    <Fragment key={link.href}>
+                      {" · "}
+                      <a href={link.href} target="_blank" rel="noopener noreferrer" className="whitespace-nowrap underline underline-offset-2 hover:text-paper">
+                        {link.label}
+                      </a>
+                    </Fragment>
+                  ))}
+                </p>
               </article>
             ))}
           </section>

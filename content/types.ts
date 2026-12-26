@@ -30,6 +30,7 @@ export type Project = {
   context: string;
   text: string;
   stack: string;
+  links?: { label: string; href: string }[];
 };
 
 export type SkillGroup = {

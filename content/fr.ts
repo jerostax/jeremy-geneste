@@ -96,6 +96,22 @@ export const fr: Content = {
   },
   projects: [
     {
+      title: "home-search-ai",
+      context: "Projet personnel, code public, décembre 2026",
+      text: "Un assistant de recherche immobilière en langage naturel, sur des annonces fictives. Claude traduit la question en filtres SQL et en recherche vectorielle, et le code vérifie chaque annonce citée. Des évaluations automatiques mesurent la qualité, le coût et la latence.",
+      stack: "Next.js, TypeScript, API Claude, RAG, pgvector, Zod",
+      links: [
+        { label: "Essayer la démo", href: "https://home-search-ai.vercel.app" },
+        { label: "Voir le code", href: "https://github.com/jerostax/home-search-ai" },
+      ],
+    },
+    {
+      title: "Jeu éducatif mobile",
+      context: "Prototype, seul développeur, depuis novembre 2026",
+      text: "Un jeu pour apprendre les tables de multiplication, avec un moteur de répétition espacée testé. Une seule base de code pour iPhone, Android et le web, en ligne sur le web et testée sur iPhone, pas encore publiée sur les stores.",
+      stack: "React Native, Expo, TypeScript",
+    },
+    {
       title: "SaaS de création de sites par IA",
       context: "Projet entrepreneurial, avec un Business Analyst, en parallèle depuis janvier 2026",
       text: "Un MVP qui crée des sites professionnels personnalisés pour les petites entreprises : contenus générés par Gemini, templates réutilisables, architecture multi-sites.",
@@ -109,8 +125,9 @@ export const fr: Content = {
     },
   ],
   skills: [
-    { label: "Front-end", items: "React, Next.js, TypeScript, JavaScript, Angular, Ionic, Tailwind CSS" },
+    { label: "Front-end", items: "React, Next.js, React Native (Expo), TypeScript, JavaScript, Angular, Ionic, Tailwind CSS" },
     { label: "Back-end et données", items: "Node.js, Express, API REST, PostgreSQL, MongoDB, Prisma" },
+    { label: "IA", items: "API Claude (tool use), RAG (pgvector), évals, API Gemini, Claude Code (agents, skills, hooks, MCP)" },
     { label: "Cloud et outils", items: "Git, Playwright, Vercel, Neon, Heroku, IBM Cloud, AWS, Salesforce, Jira, Apimo, Appian" },
   ],
   contact: {
