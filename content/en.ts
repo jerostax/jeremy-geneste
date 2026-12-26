@@ -96,6 +96,22 @@ export const en: Content = {
   },
   projects: [
     {
+      title: "home-search-ai",
+      context: "Personal project, public code, December 2026",
+      text: "A natural-language real estate search assistant, on fictional listings. Claude turns the question into SQL filters and vector search, and the code checks every listing it cites. Automated evals measure quality, cost, and latency.",
+      stack: "Next.js, TypeScript, Claude API, RAG, pgvector, Zod",
+      links: [
+        { label: "Try the demo (in French)", href: "https://home-search-ai.vercel.app" },
+        { label: "View the code", href: "https://github.com/jerostax/home-search-ai" },
+      ],
+    },
+    {
+      title: "Educational mobile game",
+      context: "Prototype, sole developer, since November 2026",
+      text: "A game to learn multiplication tables, with a tested spaced repetition engine. One codebase for iPhone, Android, and the web: live on the web and tested on iPhone, not on the app stores yet.",
+      stack: "React Native, Expo, TypeScript",
+    },
+    {
       title: "AI website generation SaaS",
       context: "Entrepreneurial side project with a Business Analyst, since January 2026",
       text: "An MVP that builds personalized business websites for small companies: Gemini-generated content, reusable templates, multi-site architecture.",
@@ -109,8 +125,9 @@ export const en: Content = {
     },
   ],
   skills: [
-    { label: "Front-end", items: "React, Next.js, TypeScript, JavaScript, Angular, Ionic, Tailwind CSS" },
+    { label: "Front-end", items: "React, Next.js, React Native (Expo), TypeScript, JavaScript, Angular, Ionic, Tailwind CSS" },
     { label: "Back-end and data", items: "Node.js, Express, REST APIs, PostgreSQL, MongoDB, Prisma" },
+    { label: "AI", items: "Claude API (tool use), RAG (pgvector), evals, Gemini API, Claude Code (agents, skills, hooks, MCP)" },
     { label: "Cloud and tools", items: "Git, Playwright, Vercel, Neon, Heroku, IBM Cloud, AWS, Salesforce, Jira, Apimo, Appian" },
   ],
   contact: {
